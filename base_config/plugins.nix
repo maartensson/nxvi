@@ -104,6 +104,7 @@
 
   treesitter = {
     enable = true;
+    folding.enable = true;
     grammarPackages = with pkgs.vimPlugins.nvim-treesitter.builtGrammars; [
       bash
       make
@@ -115,6 +116,15 @@
       xml
       yaml
     ];
+
+    opts = {
+      foldmethod = "expr";
+      foldexpr = "v:lua.vim.treesitter.foldexpr()";
+      foldlevel = 99;
+      foldlevelstart = 99;
+      foldenable = true;
+    };
+
   };
 
   blink-ripgrep.enable = true;

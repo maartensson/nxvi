@@ -59,4 +59,9 @@
     key = "<leader>a";
     action = ":AerialToggle!<CR>";
   }
+  #{ mode = "n"; key = "za"; action = "za"; }
+  #{ mode = "n"; key = "zo"; action = "zo"; }
+  #{ mode = "n"; key = "zc"; action = "zc"; }
+  #{ mode = "n"; key = "zR"; action = "zR"; }
+  #{ mode = "n"; key = "zM"; action = "zM"; }
 ]
