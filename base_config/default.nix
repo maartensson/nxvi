@@ -1,5 +1,5 @@
-{ pkgs, ... } : {
-  plugins = import ./plugins.nix { inherit pkgs; };
+{ pkgs, config, ... } : {
+  plugins = import ./plugins.nix { inherit config; };
   keymaps = import ./keymaps.nix;
 
   extraPlugins = with pkgs.vimPlugins; [ 
