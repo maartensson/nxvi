@@ -35,11 +35,12 @@
 
     clipboard = "unnamedplus";
 
-    foldmethod = "expr";
-    foldexpr = "nvim_treesitter#foldexpr()";
     foldtext = "v:lua.vim.treesitter.foldtext()";
+    foldmethod = "expr";
+    foldexpr = "v:lua.vim.treesitter.foldexpr()";
     foldlevel = 99;
     foldlevelstart = 99;
+    foldenable = true;
   };
 
   opts.completeopt = ["menu" "menuone" "noselect"];

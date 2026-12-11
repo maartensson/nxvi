@@ -1,4 +1,4 @@
-{ pkgs } : {
+{ config } : {
   # Diagnostic
   # https://github.com/folke/trouble.nvim/
   trouble = {
@@ -105,7 +105,10 @@
   treesitter = {
     enable = true;
     folding.enable = true;
-    grammarPackages = with pkgs.vimPlugins.nvim-treesitter.builtGrammars; [
+    highlight.enable = true;
+    indent.enable = true;
+
+    grammarPackages = with config.plugins.treesitter.packages.builtGrammars; [
       bash
       make
       json
@@ -116,15 +119,6 @@
       xml
       yaml
     ];
-
-    opts = {
-      foldmethod = "expr";
-      foldexpr = "v:lua.vim.treesitter.foldexpr()";
-      foldlevel = 99;
-      foldlevelstart = 99;
-      foldenable = true;
-    };
-
   };
 
   blink-ripgrep.enable = true;
