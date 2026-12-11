@@ -36,7 +36,7 @@
 
           # The package
           (nixvim.legacyPackages.${ pkgs.stdenv.hostPlatform.system }.makeNixvimWithModule {
-            inherit (pkgs) system;
+            inherit (pkgs.stdenv.hostPlatform) system;
             module = [
               ./base_config
             ]
