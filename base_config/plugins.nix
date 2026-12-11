@@ -108,7 +108,7 @@
     highlight.enable = true;
     indent.enable = true;
 
-    grammarPackages = with config.plugins.treesitter.packages.builtGrammars; [
+    grammarPackages = with config.plugins.treesitter.package.builtGrammars; [
       bash
       make
       json
