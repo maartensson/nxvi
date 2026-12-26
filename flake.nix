@@ -2,7 +2,7 @@
   description = "nixvim custom config";
 
   inputs = {
-    nixpkgs.follows = "nixpkgs";
+    nixpkgs.url  = "github:nixos/nixpkgs/nixos-26.11";
     nixvim.url = "github:nix-community/nixvim/nixos-26.11"; 
   };
 
